@@ -1,6 +1,24 @@
+# 2018-02-02
+
+## Vad har du gjort idag?
+
+* Lagt till en nav med en knapp i.
+* Lagt till en article med element inne som ska vara bilder.
+* Ställt in bakgrundsfärg till sidan och dess längd/bredd.
+
+## Vad har du lärt dig/vad var svårt?
+
+* Jag har lärt mig hur man sätter upp en meny i javascript.
+
+## Vad ska du göra nästa gång?
+
+* Lägga till bilder i min article.
+* Fixa en meny som dras ut när man klickar på knappen.
+
+
 # 2018-01-26
 
-## Vad har jag gjort idag?
+## Vad har du gjort idag?
 
 * Satt upp ett gridsystem.
 * Lagt till en header med en bakgrundsbild och en menyknapp samt även en rubrik i.
@@ -13,9 +31,10 @@ Det var svårt att sätta upp så att menyknappen och rubriken fick rätt positi
 
 Jag ska färdigställa headern och göra en navigationsdel till sidan.
 
+
 # 2018-01-19
 
-## Vad har jag gjort idag?
+## Vad har du gjort idag?
 
 * Installerat GitHub desktop.
 * Skapat en första version av layouten.
