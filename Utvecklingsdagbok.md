@@ -1,3 +1,20 @@
+# 2018-02-09
+
+## Vad har du gjort idag?
+
+* Lagt till en meny som öppnas om man trycker på menyknappen.
+* Fixat layouten till bilderna i articlen, men inte bilderna själva.
+* Ändrat upplösningen till headerbakgrunden.
+
+## Vad har du lärt dig/vad var svårt?
+
+* Det var svårt att sätta upp menyn men jag lyckades göra det.
+
+## Vad ska du göra nästa lektion?
+
+* Färdigställa den visuella designen, dvs. att ändra textfärger och typsnitt samt även fixa bilder till sidan.
+
+
 # 2018-02-02
 
 ## Vad har du gjort idag?
