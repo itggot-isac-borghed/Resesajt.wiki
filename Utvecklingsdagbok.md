@@ -1,3 +1,18 @@
+# 2018-03-02
+
+## Vad har du gjort idag?
+
+* Lagt till en bild till artiklen.
+* Börjat arbete på nästa sida som man når genom "sök resa" knappen.
+
+## Vad har du lärt dig/vad var svårt?
+
+* Det var svårt att göra en ny sida och jag kopierade över mycket från den förra. Jag blev inte färdig under lektionen.
+
+## Vad ska du göra tills nästa lektion?
+
+* Då vi inte har en nästa lektion på det här projektet så ska jag försöka göra färdigt den nya sidan om jag hinner.
+
 # 2018-02-09
 
 ## Vad har du gjort idag?
