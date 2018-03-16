@@ -1,3 +1,19 @@
+# 2018-03-16
+
+## Vad har du gjort idag?
+
+* Effektiviserat sidan med hjälp av sass och erb.
+* Minskat header bakgrunden på startsidan och tagit bort den på search sidan.
+
+## Vad har du lärt dig/vad var svårt?
+
+* Det var riktigt jobbigt och tog lång tid att konvertera sidan, men till slut lyckades jag göra det. Det hade dock gått lite snabbare om jag faktiskt läst färdigt alla instruktioner på classroom och installerat sass.
+
+## Vad ska du göra nästa lektion?
+
+* Nästa gång ska jag sätta upp search sidan och kanske påbörja arbetet på en nästa sida.
+
+
 # 2018-03-02
 
 ## Vad har du gjort idag?
@@ -12,6 +28,7 @@
 ## Vad ska du göra tills nästa lektion?
 
 * Då vi inte har en nästa lektion på det här projektet så ska jag försöka göra färdigt den nya sidan om jag hinner.
+
 
 # 2018-02-09
 
