@@ -1,3 +1,20 @@
+# 2018-03-23
+
+## Vad har du gjort idag?
+
+* Gjort färdigt alla element till searchsidan.
+* Börjat arbete på en logga.
+* Minskat bild på indexsidan och lagt till en annan.
+
+## Vad har du lärt dig/vad var svårt?
+
+* Det var rätt så svårt att markera ut bitar till loggan då jag hade glömt att ta med mig en datormus till skolan.
+
+## Vad ska du göra härnäst?
+
+* Innan inlämningen ska jag lägga till några fler bilder till sidan och göra färdigt loggan. Dessutom ska jag lägga till lite text på några ställen i sidan. Förutom det är det inte så mycket mer.
+
+
 # 2018-03-16
 
 ## Vad har du gjort idag?
